@@ -1,7 +1,7 @@
 """
 generate_excel.py
 Genera el archivo LogiTrack_Pro_ERU_Picking.xlsx con 2 hojas:
-  - ERU    : Exactitud de Registro por Ubicación (21 columnas, estilo SAP)
+  - ERU    : Exactitud de Registro por Ubicación (20 columnas, estilo SAP)
   - Picking: Cumplimiento de Picking              (22 columnas, estilo SAP)
 """
 
